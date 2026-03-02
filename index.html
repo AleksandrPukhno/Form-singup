@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>From</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+            rel="stylesheet">
+        <link rel="stylesheet" href="./css/style.css">
+    </head>
+    <body>
+        <main class="main">
+            <div class="container">
+                <section class="section">
+                    <div class="side">
+                        <h2 class="title_2">Create an Account</h2>
+
+                        <form class="form">
+                            <div class="row">
+                                <div class="col col_half">
+                                    <label class="label" for="first-name">First
+                                        Name</label>
+                                    <input type="text" id="first-name">
+                                </div>
+                                <div class="col col_half">
+                                    <label class="label" for="last-name">Last
+                                        Name</label>
+                                    <input type="text" id="last-name">
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col col_full">
+                                    <label class="label"
+                                        for="mail">E-mail</label>
+                                    <input type="email" id="mail">
+                                    <p class="text">We'll never share your email
+                                        with anyone else.</p>
+                                </div>
+                            </div>
+
+                            <div class="form__gender gender">
+                                <div class="gender__item">
+                                    <label>
+                                        <input type="radio" name="gender">
+                                        <span class="gender__check"></span>
+                                        Men
+                                    </label>
+                                    <label>
+                                        <input type="radio" name="gender">
+                                        <span class="gender__check"></span>
+                                        Women
+                                    </label>
+                                </div>
+
+                                <div class="row">
+                                    <div class="col col_half">
+                                        <label class="label"
+                                            for="country">Country</label>
+                                        <select class="form_select" id="country"
+                                            name="country" required>
+                                            <option value selected
+                                                disabled>Select</option>
+                                            <option value="uk">Ukraine</option>
+                                            <option value="eu">Europe</option>
+                                            <option value="us">USA</option>
+                                        </select>
+                                    </div>
+                                    <div class="col col_half">
+                                        <label class="label"
+                                            for="city">City</label>
+                                        <input type="text" id="city">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <button class="btn btn_full">Sign Up</button>
+                            </div>
+                            <div class="terms">
+                                <p class="terms__text">
+                                    By clicking the 'Sign Up' button, you
+                                    confirm that you accept our <br>
+                                    <a class="text__link" href="#">Terms
+                                        of Use</a>
+                                    and <a class="text__link"
+                                        href="#">Privacy
+                                        Policy</a>
+                                </p>
+                            </div>
+                            <div class="line"></div>
+                            <div class="singup-form__login">
+                                Have an account?
+                                <a class="text__link" href="#">Log In</a>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="side">
+                        <h2 class="title_2">Profile</h2>
+                        <form class="form">
+
+                            <div class="row">
+                                <div class="col col_half">
+                                    <div class="row">
+                                        <img class="profile__avatar-img"
+                                            src="./assets/icons/user.png"
+                                            alt="avatar">
+                                        <div class="profile__avatar">
+                                            <label class="label profile__avatar-upload"
+                                                for="profile__avatar-input">
+                                                <input id="profile__avatar-input"
+                                                    type="file" accept="image/*"
+                                                    style="display: none;">
+                                            </label>
+                                            <p class="profile__avatar-text">Up to 1 MB
+                                                (300x300 px)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col col_half">
+                                    <button type="button"
+                                        class="btn-trash"
+                                        title="Delete">
+                                        <img src="./assets/icons/Trash.png"
+                                            alt="Trash">
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col col_half">
+                                    <label class="label" for="name">
+                                        Name</label>
+                                    <input type="text" id="name">
+                                </div>
+                                <div class="col col_half">
+                                    <label class="label"
+                                        for="p-mail">E-mail</label>
+                                    <input type="email" id="p-mail">
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col col_half">
+                                    <label class="label"
+                                        for="row-country">Country</label>
+                                    <select class="form_select" id="row-country"
+                                        name="country" required>
+                                        <option value selected
+                                            disabled>Select</option>
+                                        <option value="uk">Ukraine</option>
+                                        <option value="eu">Europe</option>
+                                        <option value="us">USA</option>
+                                    </select>
+                                </div>
+                                <div class="col col_half">
+                                    <label class="label"
+                                        for="row-city">City</label>
+                                    <input type="text" id="row-city">
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col col_half">
+                                    <label class="label" for="zip_code">
+                                        Zip Code</label>
+                                    <input type="number" id="zip_code">
+                                </div>
+                                <div class="col col_half">
+                                    <label class="label"
+                                        for="phone">Phone Number</label>
+                                    <input type="tel" id="phone">
+                                </div>
+                            </div>
+                            <div class="row">
+                                <button class="btn btn_min">Update</button>
+                            </div>
+                        </form>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </body>
+</html>
